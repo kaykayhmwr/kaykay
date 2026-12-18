@@ -76,3 +76,16 @@ h1 { max-width: 100%; }
     .side:not(:disabled) span { opacity: .45; }
     footer { padding-top: 25px; }
 }
+
+.portfolio {
+    padding-top: 0;
+}
+
+header {
+    top: 0;
+    padding-top: 5px;
+}
+
+.story-bars button {
+    padding-top: 0;
+}
