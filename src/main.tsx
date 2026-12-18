@@ -8,7 +8,7 @@ function initialLanguage():Language{try{return localStorage.getItem('portfolio-l
 function App(){
  const [lang,setLang]=useState<Language>(initialLanguage);
  const [page,setPage]=useState(0);
- const [intro,setIntro]=useState(()=>!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+ const [intro, setIntro] = useState(false);
  const finishIntro=useCallback(()=>setIntro(false),[]);
  const move=useCallback((delta:number)=>setPage(p=>Math.max(0,Math.min(1,p+delta))),[]);
  const start=useRef<{x:number;y:number}|null>(null);
