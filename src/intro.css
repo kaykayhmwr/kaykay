@@ -33,7 +33,13 @@
 
 /* Mobile */
 @media (max-width: 767px) {
-    .opening-name { font-size: 7vw; }
-    .outline-name { font-size: 6.8vw; -webkit-text-stroke: 0.7px white; }
+    .opening-name, .outline-name {
+        font-size: 13vw;
+        line-height: .95;
+        white-space: normal;
+        text-align: center;
+    }
+    .opening-name .name-line, .outline-name .name-line { display: block; }
+    .outline-name { -webkit-text-stroke: .9px white; }
     .counter { font-size: 11vw; }
 }

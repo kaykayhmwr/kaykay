@@ -61,6 +61,14 @@ export default function Intro({ onFinish }: { onFinish: () => void }) {
     return () => cancelAnimationFrame(id);
   }, [onFinish]);
 
+  const words = introConfig.name.split(' ');
+  const name = (
+    <>
+      <span className="name-line">{words.slice(0, 2).join(' ')}</span>{' '}
+      <span className="name-line">{words.slice(2).join(' ')}</span>
+    </>
+  );
+
   return (
     <div className={`intro-sequence scene-${scene}`}>
       {/* Load the responsive photograph from the beginning, not at reveal time. */}
@@ -77,7 +85,7 @@ export default function Intro({ onFinish }: { onFinish: () => void }) {
         />
       </picture>
 
-      {scene === 0 && <div className="opening-name">{introConfig.name}</div>}
+      {scene === 0 && <div className="opening-name">{name}</div>}
       {scene === 1 && <div className="nickname">{introConfig.nickname}</div>}
       {scene === 2 && (
         <div className="repeat-name">
@@ -95,7 +103,7 @@ export default function Intro({ onFinish }: { onFinish: () => void }) {
       {scene === 5 && (
         <>
           <div className="reveal-grain" />
-          <div className="outline-name">{introConfig.name}</div>
+          <div className="outline-name">{name}</div>
         </>
       )}
     </div>
