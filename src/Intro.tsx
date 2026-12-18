@@ -2,7 +2,7 @@ import {useEffect,useState} from 'react';
 import './intro.css';
 export const introConfig = {
   name: 'NGUYEN HO VINH HIEN', nickname: 'KAYKAY',
-  portrait: 'portrait.jpg', durations: [260,180,180,200,650,550],
+  portrait: 'portrait.jpg', durations: [260,180,180,180,650,550],
   counterStart: 959, counterEnd: 99999999,
 };
 export function formatCounter(value:number){return String(Math.floor(value)).padStart(8,'0').match(/.{2}/g)!.join(':');}
