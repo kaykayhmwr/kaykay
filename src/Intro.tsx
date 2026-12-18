@@ -7,8 +7,7 @@ export const introConfig = {
   portraitDesktop: '1.jpg',
   portraitMobile: '2.jpg',
   portraitFallback: 'portrait.jpg',
-  // Opening, name, repeated text, zoom, counter, portrait (milliseconds).
-  durations: [260, 180, 180, 200, 200, 550],
+  durations: [260, 180, 180, 200, 200, 250],
   counterStart: 959,
   counterEnd: 99999999,
 };
